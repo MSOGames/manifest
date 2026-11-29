@@ -14,56 +14,56 @@
   },
   "games": {
     "freecell": {
-      "version": "1.4.54",
-      "releaseDate": "2026-11-27",
-      "releaseNotes": "The Race chip gets its own strip on any edge; Large print keeps long columns on the board.",
+      "version": "1.4.55",
+      "releaseDate": "2026-11-29",
+      "releaseNotes": "The Race strip clears the frame and the feedback button; the header clock stops the moment you win.",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.54/Freecell-Update.exe",
-          "size": 143944600,
-          "sha256": "fa738957f88cf35f2aa35e7022c45ccc5a8aa968803cfcd4e46223290fa1368a"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.55/Freecell-Update.exe",
+          "size": 143973056,
+          "sha256": "b0a58f8a945f8c52f37fd0c32db21b9ef3064ef825dbf6a846ed763da38f207d"
         },
         "darwin-arm64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.54/MSOFreeCell-Update-mac-arm64.zip",
-          "size": 142884329,
-          "sha256": "14390cb6071016e8ee6a03d20b8d0e2c2b02246385a3669e520bfd22bf7d23ef"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.55/MSOFreeCell-Update-mac-arm64.zip",
+          "size": 142908382,
+          "sha256": "c3443f9516b55ee4bb381fd6c38533d8cc5213a71c97d6f3fade46adc2f53cd2"
         },
         "darwin-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.54/MSOFreeCell-Update-mac-x64.zip",
-          "size": 150109485,
-          "sha256": "46d4b9514551e52ef7d391adaa4ac18aebb909b2250d7fa17eaa7be9e20743c7"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.55/MSOFreeCell-Update-mac-x64.zip",
+          "size": 150133554,
+          "sha256": "438b88063d8579b0cd1a808fdf13e4172e8324b30343f29431d0f9f1edd99bd8"
         },
         "linux-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.54/Freecell-Update-Linux.AppImage",
-          "size": 157423696,
-          "sha256": "f1a1fca24108fbeb4282f396ec36377348e40849fc6e97c63cff893d05ad95b8"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.55/Freecell-Update-Linux.AppImage",
+          "size": 157452141,
+          "sha256": "df83b423119c6deaf5873db75a1914094a28c57b390ac30c0a7b12616f79cebf"
         }
       }
     },
     "minesweeper": {
-      "version": "1.1.97",
-      "releaseDate": "2026-11-27",
-      "releaseNotes": "The Race chip gets its own strip on any edge.",
+      "version": "1.1.98",
+      "releaseDate": "2026-11-29",
+      "releaseNotes": "The Race strip clears the frame and the feedback button.",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.97/Minesweeper-Update.exe",
-          "size": 125154184,
-          "sha256": "cea0dea6424ffb8efd18b89c59c2886cf9e188bce217c222325874bff287815d"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.98/Minesweeper-Update.exe",
+          "size": 125173152,
+          "sha256": "b6c7008bc07852e845405844a3d9860b975fd492f109d20b0792e2635047d7ed"
         },
         "darwin-arm64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.97/MSOMinesweeper-Update-mac-arm64.zip",
-          "size": 121089589,
-          "sha256": "2b0fd0b83348e4ca03abab07691f06a2c73e9128fdadd1caa327e919a5463432"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.98/MSOMinesweeper-Update-mac-arm64.zip",
+          "size": 121113427,
+          "sha256": "7efafa28ec00417479c346ac25d6e54f99b220605dd963df845d54e04f56a113"
         },
         "darwin-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.97/MSOMinesweeper-Update-mac-x64.zip",
-          "size": 128314801,
-          "sha256": "f9dc1bc74792abd73c8ee2ae4b3395d8ff5cc04cdcb26be96b0c50e0426f8ddf"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.98/MSOMinesweeper-Update-mac-x64.zip",
+          "size": 128338616,
+          "sha256": "92810f249b33c5cedbfe7f6989506b12aad7699ee6e66dcff082e502a7aeec71"
         },
         "linux-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.97/Minesweeper-Update-Linux.AppImage",
-          "size": 136057130,
-          "sha256": "5cdb51e0b0e811aae7642e65e4e99d8850f6dc9b44110aa58f0465e5a6af8461"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.98/Minesweeper-Update-Linux.AppImage",
+          "size": 136081425,
+          "sha256": "a978919fbf42532b18c7151ce27d2e2feec394aba376b054ce530f44935d9707"
         }
       }
     }
