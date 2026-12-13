@@ -14,56 +14,56 @@
   },
   "games": {
     "freecell": {
-      "version": "1.4.57",
-      "releaseDate": "2026-12-11",
-      "releaseNotes": "Give up on a deal and you may be asked one short question; New Game waits for a win still being saved; the skill chart says what its axes mean.",
+      "version": "1.4.58",
+      "releaseDate": "2026-12-13",
+      "releaseNotes": "Replays show the move arcs the player saw, with a Player's arcs switch; Large print tightens only the long column; the win screen shows your run in its real place in Top Players; a win after a group or Arena round and an undo is no longer refused.",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.57/Freecell-Update.exe",
-          "size": 144017320,
-          "sha256": "2b86b6bafe11b0794435e3cc2195ada0f9668b1bfacb1cf351a1f4a1df2ad48a"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.58/Freecell-Update.exe",
+          "size": 143909568,
+          "sha256": "f91006340d8787b00f354f2a440945fdf6188bef1fe5253437a274018d579a2e"
         },
         "darwin-arm64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.57/MSOFreeCell-Update-mac-arm64.zip",
-          "size": 143048457,
-          "sha256": "c0fe265d4246a2425b24aab60d4bf327e487252963f20575e7350e331dc50650"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.58/MSOFreeCell-Update-mac-arm64.zip",
+          "size": 142928195,
+          "sha256": "41f90b03bcca458fc6540cb72fd2a27b4e9227667a95d3d8565e2a05801d3803"
         },
         "darwin-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.57/MSOFreeCell-Update-mac-x64.zip",
-          "size": 150273666,
-          "sha256": "c9afbbbcd2480ad09bc1bf195a171de47f831df32a01ba757cc41371f1161cf9"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.58/MSOFreeCell-Update-mac-x64.zip",
+          "size": 150153395,
+          "sha256": "d2ea6d8866f5d2a75876d50a17cf9d8586cf12f3524bfad0f0f5970580cb50a0"
         },
         "linux-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.57/Freecell-Update-Linux.AppImage",
-          "size": 157587366,
-          "sha256": "5061efa5622dfb83f7216ebdf7cdd78ffcf3d82be9676aea0de19f84a02d34e7"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.58/Freecell-Update-Linux.AppImage",
+          "size": 157460478,
+          "sha256": "7207d0406d00584ed5412ec052c5bbbdbff5e3c711a16c7edcc41802e8ceb2a7"
         }
       }
     },
     "minesweeper": {
-      "version": "1.1.101",
-      "releaseDate": "2026-12-11",
-      "releaseNotes": "Smooth touch zoom and pan on the board; New Game waits for a win still being saved; shared messages say board.",
+      "version": "1.1.102",
+      "releaseDate": "2026-12-13",
+      "releaseNotes": "The win screen shows the board you just finished in its real place in Top Players; a recording keeps its pace through a group or Arena round.",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.101/Minesweeper-Update.exe",
-          "size": 125312384,
-          "sha256": "665044c72297635f55f5431c75feedda33c9295501eff11b4033a08ce9faa44d"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.102/Minesweeper-Update.exe",
+          "size": 125287664,
+          "sha256": "c8b4c19accdb1f227c4fea56bc7e4702894f23654ad80e8e6c0e43cc4f66ff6b"
         },
         "darwin-arm64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.101/MSOMinesweeper-Update-mac-arm64.zip",
-          "size": 121256044,
-          "sha256": "4f5c30b05cdab6b9965f830ea809f93fc8facde670b639bd4008a8e7d1d53dda"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.102/MSOMinesweeper-Update-mac-arm64.zip",
+          "size": 121231927,
+          "sha256": "1813a9b002d334f30da09717818ef635d7e80df3cd69058103576269505951e4"
         },
         "darwin-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.101/MSOMinesweeper-Update-mac-x64.zip",
-          "size": 128481230,
-          "sha256": "cc2347d5d11e5588a1bad06082c88d8e26e6ebcb3d2432eb8cd20a24dafafa1a"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.102/MSOMinesweeper-Update-mac-x64.zip",
+          "size": 128457111,
+          "sha256": "3d183506a4c7a635e32f903cf918fd65c8a8c2b957f0e85529c4d4fe4a243600"
         },
         "linux-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.101/Minesweeper-Update-Linux.AppImage",
-          "size": 136233338,
-          "sha256": "177ec0e501d70382ee8181fce848eef4454950607fc2341cee00eb2f38341579"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.1.102/Minesweeper-Update-Linux.AppImage",
+          "size": 136212879,
+          "sha256": "fb97cf945eadc3959e5a40ce60d4c77de5fe6c4cad5c47abe745e66374447ddc"
         }
       }
     }
