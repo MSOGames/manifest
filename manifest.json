@@ -14,56 +14,56 @@
   },
   "games": {
     "freecell": {
-      "version": "1.4.61",
-      "releaseDate": "2026-12-27",
-      "releaseNotes": "Offline launches now recover on their own, a countdown shows when the next Daily lands, and the Daily calendar shows today's result.",
+      "version": "1.4.62",
+      "releaseDate": "2027-01-01",
+      "releaseNotes": "Quiet on-board deal labels for Daily, Archive, Challenge, and Practice; millisecond quest and ghost-race timing; beaten higher-tier record holders on Top Players and pace charts; and won-deal Undo protection.",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.61/Freecell-Update.exe",
-          "size": 143653248,
-          "sha256": "5a9b675bb77350c924802251ac9ce16209f1acba1331d2576cae9afa4ea70be2"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.62/Freecell-Update.exe",
+          "size": 143760544,
+          "sha256": "67137f562470aa98020841dc63d826c02c957bd53a9fa857b60991efa661dbe1"
         },
         "darwin-arm64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.61/MSOFreeCell-Update-mac-arm64.zip",
-          "size": 142223678,
-          "sha256": "16bc7c16f36276473f4db6363cd78e1697be892292b43d70d3d6ad44bc7d30d9"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.62/MSOFreeCell-Update-mac-arm64.zip",
+          "size": 142371256,
+          "sha256": "b4aab26da61387c2f7b16276e4c45ecdb3682fbe3a87fc64908e29a4fe9319ee"
         },
         "darwin-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.61/MSOFreeCell-Update-mac-x64.zip",
-          "size": 149517353,
-          "sha256": "d19d6862c2000c176137bca8a94198978ee6324d65d7e90185c4f498aa8c5a3d"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.62/MSOFreeCell-Update-mac-x64.zip",
+          "size": 149664936,
+          "sha256": "9eecee2843933aebbe815fadb3742a259ceeeeafcfac7f6126cb4e57e7135533"
         },
         "linux-x64": {
-          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.61/Freecell-Update-Linux.AppImage",
-          "size": 161202507,
-          "sha256": "fdf74de4423dfdf311ce5b9b575ed26de79420af8a99b1ea4dc15f49651b85b9"
+          "url": "https://github.com/MSOGames/Freecell/releases/download/v1.4.62/Freecell-Update-Linux.AppImage",
+          "size": 161555610,
+          "sha256": "1a03e61d2c39352851520e727c6d744b2df9ecc48cb393c903e9d4a5cf906bf4"
         }
       }
     },
     "minesweeper": {
-      "version": "1.2.2",
-      "releaseDate": "2026-12-27",
-      "releaseNotes": "The connect box keeps trying until the server answers, a countdown shows when the next Daily lands, and the Daily calendar shows today's result.",
+      "version": "1.2.3",
+      "releaseDate": "2027-01-01",
+      "releaseNotes": "Quiet on-board deal labels, an Arena fix so mine-hitting opponents no longer decide the race, millisecond quest and ghost-race timing, and flag-first pace curves.",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.2/Minesweeper-Update.exe",
-          "size": 125908792,
-          "sha256": "55fb99c110cbc4ede0af09ca9bdce1ede0c5d1f95b3986c943d00b31c7b4e026"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.3/Minesweeper-Update.exe",
+          "size": 126017688,
+          "sha256": "199f68ef23e06ef523d8e0797737b6a3a3ab60ad6ca4ec73e82343fbea2b1242"
         },
         "darwin-arm64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.2/MSOMinesweeper-Update-mac-arm64.zip",
-          "size": 122053626,
-          "sha256": "23340d94085ecf4d03b2ee2a569fbdd36c518a0bf34af78db1ba9e3a6555790c"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.3/MSOMinesweeper-Update-mac-arm64.zip",
+          "size": 122193261,
+          "sha256": "52d4f1f06a5b3757beece4b44b85362286ccc0781334409a33e8f2c7a8da2421"
         },
         "darwin-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.2/MSOMinesweeper-Update-mac-x64.zip",
-          "size": 129347368,
-          "sha256": "04d64892d9fa829dabf5b9599fb166b80c2ccff3503831ff323a0c6a368ba6d0"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.3/MSOMinesweeper-Update-mac-x64.zip",
+          "size": 129486987,
+          "sha256": "b771dbab94c9d16e07837fe1a38d80c46f9a791c4d2494b4d90bbc175c0dff07"
         },
         "linux-x64": {
-          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.2/Minesweeper-Update-Linux.AppImage",
-          "size": 139877753,
-          "sha256": "aecb19cc3573608e2a2aa6bd7af72c1b1ae85588cdadbf372a02ebf4365189f8"
+          "url": "https://github.com/MSOGames/Minesweeper/releases/download/v1.2.3/Minesweeper-Update-Linux.AppImage",
+          "size": 140066661,
+          "sha256": "65a3f5674d357b088b969f166ac61f19669afe0c8f3c1230f8a436a78a07f34a"
         }
       }
     }
